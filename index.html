@@ -6,6 +6,10 @@
         <title>Regi Heksa Ananda</title>
         <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
         <link rel="stylesheet" href="style.css">
+        <link rel="manifest" href="manifest.json">
+        <link rel="icon" href="./Image/Icons/Logo-512.png" type="image/png">
+        <link rel="apple-touch-icon" href="./Image/Icons/Logo-192.png">
+        <meta name="theme-color" content="#dbc2a6">
     </head>
 
 
@@ -100,10 +104,12 @@
                 <script class="successModal">
                     function handleSubmit() {
                         alert("Form berhasil dikirim!");
-                        return false; // mencegah reload halaman
+                        return false;
                     }
                 </script>
             </section>
+            <button id="installBtn" class="installButton" style="display:none;">Install PWA</button>
         </div>
+        <script src="script.js"></script>
     </body>
 </html>
